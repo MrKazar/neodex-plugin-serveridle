@@ -1,0 +1,89 @@
+{
+  "id": "mrkazar.serveridle",
+  "name": "Server Idle",
+  "version": "1.1.0",
+  "author": "MrKazar",
+  "description": "Jeu idle de gestion de serveurs : remplis des racks de CPU, GPU, NPU et RAM, améliore chaque composant, l'alimentation et le refroidissement (de l'air au watercooling, à l'immersion puis à la cryogénie), honore les commandes des clients et fais grandir ton datacenter sur 4 générations de racks. Électricité, pannes, incidents, recherche, équipe et prestige.",
+  "icon": "icon.png",
+  "entry": "index.js",
+  "view": "serveridle",
+  "neobase": ">=4.0.0",
+  "sdk": "2.1.0",
+  "type": "app",
+  "category": "Jeux",
+  "mobile": false,
+  "compatibility": [
+    "windows",
+    "linux"
+  ],
+  "syncMode": "progression",
+  "syncInfo": "Ta partie (argent, racks, recherche, prestige) : l'appareil qui a joué le plus récemment gagne.",
+  "system": false,
+  "dependencies": {},
+  "permissions": [
+    "storage"
+  ],
+  "succes": [
+    {
+      "id": "upgrade",
+      "nom": "Premier upgrade",
+      "texte": "Améliorer un composant"
+    },
+    {
+      "id": "gpu",
+      "nom": "Premier GPU",
+      "texte": "Acheter un GPU"
+    },
+    {
+      "id": "millionnaire",
+      "nom": "Millionnaire",
+      "texte": "Gagner 1 million de $"
+    },
+    {
+      "id": "milliardaire",
+      "nom": "Milliardaire",
+      "texte": "Gagner 1 milliard de $"
+    },
+    {
+      "id": "livreur",
+      "nom": "Livreur",
+      "texte": "Livrer 10 commandes"
+    },
+    {
+      "id": "prestataire",
+      "nom": "Prestataire",
+      "texte": "Livrer 100 commandes"
+    },
+    {
+      "id": "coupdechaud",
+      "nom": "Coup de chaud",
+      "texte": "Dépasser 90 °C"
+    },
+    {
+      "id": "watercooling",
+      "nom": "Watercooling",
+      "texte": "Passer au watercooling"
+    },
+    {
+      "id": "givre",
+      "nom": "Givre",
+      "texte": "Passer au changement de phase",
+      "cache": true
+    },
+    {
+      "id": "rackcomplet",
+      "nom": "Rack complet",
+      "texte": "Tout améliorer au maximum dans le rack 01"
+    },
+    {
+      "id": "expansion",
+      "nom": "Expansion",
+      "texte": "Débloquer le rack 02"
+    },
+    {
+      "id": "marathon",
+      "nom": "Marathon",
+      "texte": "Jouer 10 heures"
+    }
+  ]
+}

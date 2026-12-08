@@ -35,3 +35,5 @@ The game is kept in the plugin folder every 10 seconds and synced by NeoDex: the
 ## Technical
 
 The game is written in Rust (custom renderer, wgpu) and compiled to WebAssembly; it draws with WebGL2 in the plugin's canvas. `index.js` holds the compiled engine and the wasm-bindgen loader. It only asks for the `storage` permission and does not use the Internet.
+
+When NeoDex is in English, the game shows in English: before it starts, the loader replaces each French text of the engine in memory with its translation (table `SI_EN` in `index.js`).

@@ -1,0 +1,9 @@
+{
+  "pluginId": "mrkazar.serveridle",
+  "repo": "MrKazar/neodex-plugin-serveridle",
+  "version": "1.1.1",
+  "sha256": "0adae3ba96fd6192552b5be52aff365fac9d1c2cc1f433cdba9e30c6b8a65a23",
+  "approvedAt": "2026-12-07T17:06:28.509Z",
+  "neobase": ">=4.0.0",
+  "signature": "mymvdejZnnh24GXNN/h5H+9wXTLnqqTrKePS7dhvz0YAEVELU+o1QwVnUK7TUPaXAT/4Hz4yvKtdvhUMjcxzBw=="
+}

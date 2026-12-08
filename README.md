@@ -33,3 +33,5 @@ La partie est gardée dans le dossier du plugin toutes les 10 secondes et synchr
 ## Technique
 
 Le jeu est écrit en Rust (moteur de rendu maison, wgpu) et compilé en WebAssembly ; il dessine en WebGL2 dans le canvas du plugin. `index.js` contient le moteur compilé et l'amorce générée par wasm-bindgen. Il ne demande que l'autorisation `storage` et n'utilise pas Internet.
+
+Quand NeoDex est en anglais, le jeu s'affiche en anglais : avant le démarrage, l'amorce remplace en mémoire chaque texte français du moteur par sa traduction (table `SI_EN` dans `index.js`).
